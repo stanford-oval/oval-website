@@ -93,18 +93,18 @@
 }
 
 .news-label-grants {
-  color: rgba(122, 80, 14, 0.72);
-  background: rgba(240, 214, 160, 0.4);
+  color: rgba(122, 80, 14, 0.92);
+  background: rgba(240, 214, 160, 0.78);
 }
 
 .news-label-publications {
-  color: rgba(67, 12, 121, 0.62);
-  background: rgba(217, 197, 237, 0.45);
+  color: rgba(67, 12, 121, 0.88);
+  background: rgba(217, 197, 237, 0.82);
 }
 
 .news-label-demos {
-  color: rgba(14, 96, 102, 0.72);
-  background: rgba(186, 224, 222, 0.42);
+  color: rgba(14, 96, 102, 0.92);
+  background: rgba(186, 224, 222, 0.78);
 }
 
 .news-link a {
