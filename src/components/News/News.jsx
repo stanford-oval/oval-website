@@ -61,7 +61,7 @@ const newsItems = [
     date: "August 2026",
     category: "grants",
     event:
-      'Shicheng Liu, Harshit Joshi, Priyank Shethia, and Jiuding Sun took first place in the inaugural <a href="https://www.databricks.com/blog/evaluating-ai-agents-live-grounded-reasoning-cup">Databricks Grounded Reasoning Cup</a> with 63.3% accuracy.',
+      'Shicheng Liu, Harshit Joshi, Priyank Shethia, and Jiuding Sun represented Stanford and took first place in the inaugural <a href="https://www.databricks.com/blog/evaluating-ai-agents-live-grounded-reasoning-cup">Databricks Grounded Reasoning Cup</a>.',
   },
   {
     date: "November 2025",
