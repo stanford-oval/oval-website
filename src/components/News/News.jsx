@@ -137,18 +137,21 @@ export default function News() {
 
   return (
     <div>
-      <div className="news-filters" role="group" aria-label="Filter news">
-        {categories.map((category) => (
-          <button
-            key={category.id}
-            type="button"
-            className="news-filter"
-            aria-pressed={active === category.id}
-            onClick={() => setActive(category.id)}
-          >
-            {category.label}
-          </button>
-        ))}
+      <div className="news-header">
+        <h4>News</h4>
+        <div className="news-filters" role="group" aria-label="Filter news">
+          {categories.map((category) => (
+            <button
+              key={category.id}
+              type="button"
+              className={`news-filter news-filter-${category.id}`}
+              aria-pressed={active === category.id}
+              onClick={() => setActive(category.id)}
+            >
+              {category.label}
+            </button>
+          ))}
+        </div>
       </div>
       <ul>
         {visible.map((item, index) => (
