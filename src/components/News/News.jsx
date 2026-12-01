@@ -1,112 +1,165 @@
-import styles from "./news.css";
+import { useState } from "react";
+import "./news.css";
+
+const categories = [
+  { id: "all", label: "All" },
+  { id: "grants", label: "Grants/Awards" },
+  { id: "publications", label: "Publications and Presentations" },
+  { id: "demos", label: "Demos" },
+];
+
+const categoryLabels = {
+  grants: "Grants/Awards",
+  publications: "Publications and Presentations",
+  demos: "Demos",
+};
 
 const newsItems = [
   {
     date: "November 2026",
+    category: "grants",
     event:
       'OVAL was selected for a <a href="https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants">2026 Stanford HAI Hoffman-Yee Grant</a> for "Making Precision Medicine a Reality with Human-Centered AI." The team is developing Scientific Researcher, an open-source AI platform that helps specialists investigate treatment questions existing studies cannot answer. Starting with breast cancer, it connects results to verified sources and reasoning experts can inspect and correct.',
   },
   {
     date: "October 2026",
+    category: "demos",
     event:
       '<a href="https://conversations.heynoora.com">Noora Social Conversations</a> launches as a free public beta to help people practice scenarios for empathy, question-asking, compliments, and more.',
   },
   {
     date: "November 2024",
+    category: "publications",
     event:'Shicheng Liu and Sina Semnani presented the paper <a href="https://arxiv.org/abs/2407.11417">SPINACH: SPARQL-Based Information Navigation for Challenging Real-World Questions</a> at the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), Miami, Florida, USA.'
   },
-   {
+  {
     date: "November 2024",
+    category: "publications",
     event:'Yucheng Jiang presented the paper <a href="https://arxiv.org/abs/2408.15232">Into the Unknown Unknowns: Engaged Human Learning through Participation in Language Model Agent Conversations</a> at the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), Miami, Florida, USA.'
   },
   {
     date: "November 2024",
+    category: "publications",
     event:'Kazuaki Furumai presented the paper <a href="https://arxiv.org/abs/2407.03585">Zero-shot Persuasive Chatbots with LLM-Generated Strategies and Information Retrieval</a> at the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), Miami, Florida, USA.'
   },
   {
     date: "August 2024",
+    category: "publications",
     event:
       'Jialiang Xu presented the paper <a href="https://arxiv.org/abs/2406.00562">SPAGHETTI: Open-Domain Question Answering from Heterogeneous Data Sources with Retrieval and Semantic Parsing</a> at the 62nd Annual Meeting of the Association for Computational Linguistics (ACL), Bangkok, Thailand.'
   },
   {
     date: "June 2024",
+    category: "grants",
     event:
     '<a href="https://arxiv.org/abs/2305.14292">WikiChat: Stopping the hallucination of large language model chatbots by few-shot grounding on Wikipedia</a> won <a href="https://x.com/wikiworkshop/status/1803793163665977481">The Wikimedia Foundation Research Award of the Year 2024</a>!',
   },
   {
     date: "June 2024",
+    category: "publications",
     event:
     'Yijia Shao presented the paper <a href="https://arxiv.org/abs/2402.14207">Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models</a> at the 2024 North American Chapter of Association for Computational Linguistics (NAACL), Mexico City, Mexico.',
   },
   {
     date: "June 2024",
+    category: "publications",
     event:
     'Shicheng Liu presented the paper <a href="https://arxiv.org/abs/2311.09818">SUQL: Conversational Search over Structured and Unstructured Data with Large Language Models</a> at the 2024 North American Chapter of Association for Computational Linguistics (NAACL), Mexico City, Mexico.',
   },
   {
     date: "May 2024",
+    category: "grants",
     event:
     '3 OVAL projects are awarded <a href="https://brown.columbia.edu/2024-25-magic-grants/">2024-2025 Magic Grants</a>! "African History from the Bottom Up with LLM-Augmented Agents" led by Sina Semnani, "Cross-Lingual Multi-Perspective News" led by Jialiang Xu, and "DataTalk: All Documents and Data, All at Once, All Verified" led by Shicheng Liu.',
   },
   {
     date: "Mar 2024",
+    category: "publications",
     event:
     'Jackie Yang presented the paper <a href="https://jya.ng/amma">AMMA: Adaptive Multimodal Assistants Through Automated State Tracking and User Model-Directed Guidance Planning</a> at the 2024 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), Orlando, FL.',
   },
   {
     date: "Dec 2023",
+    category: "publications",
     event:
       'Elizaveta Pertseva presented the paper <a href="https://arxiv.org/abs/2305.14202">Fine-tuned LLMs Know More, Hallucinate Less with Few-Shot Sequence-to-Sequence Semantic Parsing over Wikidata</a> at the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP), Singapore.',
   },
   {
     date: "Dec 2023",
+    category: "publications",
     event:
       'Sina Semnani presented the paper <a href="https://arxiv.org/abs/2305.14292">WikiChat: Stopping the Hallucination of Large Language Model Chatbots by Few-Shot Grounding on Wikipedia</a> at the Findings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP), Singapore.',
   },
-
   {
     date: "July 2023",
+    category: "publications",
     event:
       'Mehrad Moradshahi presented the paper <a href=https://arxiv.org/abs/2306.17674">X-RiSAWOZ: High-Quality End-to-End Multilingual Dialogue Datasets and Few-shot Agents</a> at the Association for Computational Linguistics (ACL), Toronto, Canada.',
   },
   {
     date: "May 2023",
+    category: "publications",
     event:
       'Monica Lam presented a plenary talk "Controlling and Grounding Large Language Models for Conversational Assistants" at the Xpo Research Symposium of the Institute for Computational and Mathematical Engineering.',
   },
   {
     date: "May 2023",
+    category: "publications",
     event:
       'Mehrad Moradshahi presented two papers <a href="https://arxiv.org/abs/2302.09424">Zero and Few-Shot Localization of Task-Oriented Dialogue Agents with a Distilled Representation</a> and <a href="https://arxiv.org/abs/2111.02574">Contextual Semantic Parsing for Multilingual Task-Oriented Dialogues</a> at the European Chapter of the Association for Computational Linguistics (EACL), Dubrovnik, Croatia.',
   },
   {
     date: "Nov 2022",
+    category: "publications",
     event:
       "Monica Lam presented a keynote at the 9th International Conference on Information Management and Big Data (SIMBig) in Lima, Peru.",
   },
   {
     date: "Nov 2022",
+    category: "publications",
     event:
       'Monica Lam presented a keynote on "Taming Neural Language Models into Trustworthy Conversational Virtual Assistants" at the Open Data Science Conference in San Francisco.',
   },
 ];
 
 export default function News() {
+  const [active, setActive] = useState("all");
+  const visible =
+    active === "all"
+      ? newsItems
+      : newsItems.filter((item) => item.category === active);
+
   return (
-    <ul>
-      {newsItems.map((item) => (
-        <>
-          <li>
-            <p class="py-2 text-lg">
-              <span class="opacity-50">{item.date} —</span>{" "}
+    <div>
+      <div className="news-filters" role="group" aria-label="Filter news">
+        {categories.map((category) => (
+          <button
+            key={category.id}
+            type="button"
+            className="news-filter"
+            aria-pressed={active === category.id}
+            onClick={() => setActive(category.id)}
+          >
+            {category.label}
+          </button>
+        ))}
+      </div>
+      <ul>
+        {visible.map((item, index) => (
+          <li key={`${item.date}-${index}`}>
+            <p className="py-2 text-lg">
+              <span className="opacity-50">{item.date} —</span>{" "}
+              <span className={`news-label news-label-${item.category}`}>
+                {categoryLabels[item.category]}
+              </span>{" "}
               <span
-                class="news-link"
+                className="news-link"
                 dangerouslySetInnerHTML={{ __html: item.event }}
               ></span>
             </p>
           </li>
-        </>
-      ))}
-    </ul>
+        ))}
+      </ul>
+    </div>
   );
 }

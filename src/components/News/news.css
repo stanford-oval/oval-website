@@ -1,3 +1,40 @@
+.news-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.news-filter {
+  border: 1px solid rgb(var(--accent));
+  border-radius: 999px;
+  padding: 0.3rem 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: rgb(var(--accent-bright));
+  background: transparent;
+  cursor: pointer;
+}
+
+.news-filter[aria-pressed="true"] {
+  background: rgb(var(--accent));
+  color: #fffefa;
+}
+
+.news-label {
+  display: inline-block;
+  margin-right: 0.15rem;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: 0.1em;
+  color: rgb(var(--accent));
+  background: rgb(var(--accent-pale));
+}
+
 .news-link a {
   color: rgb(var(--accent-bright));
   font-style: italic;
