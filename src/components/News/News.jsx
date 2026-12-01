@@ -34,6 +34,12 @@ const newsItems = [
       '<a href="https://conversations.heynoora.com">Noora Social Conversations</a> launches as a free public beta to help people practice scenarios for empathy, question-asking, compliments, and more.',
   },
   {
+    date: "February 2025",
+    category: "publications",
+    event:
+      'OVAL hosted <a href="https://hai.stanford.edu/events/first-workshop-public-ai-assistant-world-wide-knowledge-wwk">The First Workshop of a Public AI Assistant to World Wide Knowledge (WWK)</a>, February 13–14, 2025, with sponsorship from the Alfred P. Sloan Foundation and Stanford HAI.',
+  },
+  {
     date: "November 2024",
     category: "publications",
     event:'Shicheng Liu and Sina Semnani presented the paper <a href="https://arxiv.org/abs/2407.11417">SPINACH: SPARQL-Based Information Navigation for Challenging Real-World Questions</a> at the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), Miami, Florida, USA.'
