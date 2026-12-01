@@ -28,7 +28,7 @@
   animation: animate 10s cubic-bezier(0.68, -0.55, 0.27, 1.55) infinite
     alternate forwards;
   filter: blur(40px);
-  z-index: 0;
+  z-index: -1;
 
   background: linear-gradient(
     47deg,
