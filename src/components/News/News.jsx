@@ -43,6 +43,12 @@ const newsItems = [
     date: "October 2026",
     category: "publications",
     event:
+      'Shicheng Liu released the preprint <a href="https://arxiv.org/abs/2610.23845">AI-Driven Reproducibility and Analytical Robustness in Scientific Discovery</a>.',
+  },
+  {
+    date: "October 2026",
+    category: "publications",
+    event:
       'Harshit Joshi and Priyank Shethia released the preprint <a href="https://arxiv.org/abs/2610.18025">SHELDON: Reasoning through Dual Search over Hypothesis and Observation Spaces</a>.',
   },
   {
