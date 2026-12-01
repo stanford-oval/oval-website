@@ -189,11 +189,20 @@ export default function News() {
         <div className="news-filter-menu" ref={menuRef}>
           <button
             type="button"
-            className="news-filter-toggle"
+            className={`news-filter-toggle${active === "all" ? "" : " is-filtered"}`}
             aria-expanded={open}
-            aria-label="Filters"
+            aria-label={
+              active === "all"
+                ? "Filters"
+                : `Filters, ${categoryLabels[active]}`
+            }
             onClick={() => setOpen((value) => !value)}
           >
+            {active !== "all" && (
+              <span className={`news-label news-label-${active}`}>
+                {categoryLabels[active]}
+              </span>
+            )}
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"

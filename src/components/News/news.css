@@ -35,6 +35,13 @@
   color: rgb(var(--accent) / 0.8);
 }
 
+.news-filter-toggle.is-filtered {
+  width: auto;
+  gap: 0.45rem;
+  padding-left: 0.15rem;
+  color: rgb(var(--text));
+}
+
 .news-filter-icon {
   width: 1.05rem;
   height: 1.05rem;
