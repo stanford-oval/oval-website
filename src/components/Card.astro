@@ -6,11 +6,12 @@ interface Props {
 	href: string;
 	image_src: string;
 	demo_link: string;
+	demo_label?: string;
 	paper_link: string;
 	misc_text: string;
 }
 
-const { href, title, body, image_src, demo_link, paper_link, misc_text } = Astro.props;
+const { href, title, body, image_src, demo_link, demo_label = "Demo", paper_link, misc_text } = Astro.props;
 ---
 
 <li id={title} class="link-card rounded-3xl">
@@ -22,7 +23,7 @@ const { href, title, body, image_src, demo_link, paper_link, misc_text } = Astro
 			</h2>
 			<p class="text-base md:text-xl">{body}</p>
 			<div style="color:rgb(var(--accent-bright))" class="flex">
-				{demo_link && <a class="font-bold mt-2 astro-a" href={demo_link}>Demo<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="mr-5 inline-block w-4 h-4">
+				{demo_link && <a class="font-bold mt-2 astro-a" href={demo_link}>{demo_label}<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="mr-5 inline-block w-4 h-4">
 										<path stroke-linecap="round" stroke-linejoin="round" d="m4.5 19.5 15-15m0 0H8.25m11.25 0v11.25" />
 									</svg></a> }
 				{misc_text && <p  class="font-bold mt-2" >{misc_text}</p>}

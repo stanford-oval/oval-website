@@ -2,6 +2,11 @@ import styles from "./news.css";
 
 const newsItems = [
   {
+    date: "November 2026",
+    event:
+      'OVAL was selected for a <a href="https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants">2026 Stanford HAI Hoffman-Yee Grant</a> for "Making Precision Medicine a Reality with Human-Centered AI." The team is developing Scientific Researcher, an open-source AI platform that helps specialists investigate treatment questions existing studies cannot answer. Starting with breast cancer, it connects results to verified sources and reasoning experts can inspect and correct.',
+  },
+  {
     date: "October 2026",
     event:
       '<a href="https://conversations.heynoora.com">Noora Social Conversations</a> launches as a free public beta to help people practice scenarios for empathy, question-asking, compliments, and more.',
@@ -73,11 +78,6 @@ const newsItems = [
     date: "May 2023",
     event:
       'Mehrad Moradshahi presented two papers <a href="https://arxiv.org/abs/2302.09424">Zero and Few-Shot Localization of Task-Oriented Dialogue Agents with a Distilled Representation</a> and <a href="https://arxiv.org/abs/2111.02574">Contextual Semantic Parsing for Multilingual Task-Oriented Dialogues</a> at the European Chapter of the Association for Computational Linguistics (EACL), Dubrovnik, Croatia.',
-  },
-  {
-    date: "April 2023",
-    event:
-      'Monica Lam presented <a href=https://www.youtube.com/watch?v=Sj4S_eGJitI">"Controlling and Grounding Large Language Models for Conversational Assistants"</a> at the Generative AI and Foundation Models Workshop in the Computer Science Annual Affiliates Meeting.',
   },
   {
     date: "Nov 2022",
