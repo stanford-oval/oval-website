@@ -234,10 +234,11 @@ export default function News() {
         {visible.map((item, index) => (
           <li key={`${item.date}-${index}`}>
             <p className="py-2 text-lg">
-              <span className="opacity-50">{item.date} —</span>{" "}
+              <span className="opacity-50">{item.date}</span>{" "}
               <span className={`news-label news-label-${item.category}`}>
                 {categoryLabels[item.category]}
               </span>{" "}
+              <span className="opacity-50">—</span>{" "}
               <span
                 className="news-link"
                 dangerouslySetInnerHTML={{ __html: item.event }}
