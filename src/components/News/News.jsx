@@ -41,9 +41,9 @@ const newsItems = [
   },
   {
     date: "October 2026",
-    category: "demos",
+    category: "publications",
     event:
-      'Harshit Joshi and Priyank Shethia released <a href="https://sheldon.genie.stanford.edu/">SHELDON</a>, a scientific reasoning harness. <a href="https://arxiv.org/abs/2610.18025">Read the preprint</a>.',
+      'Harshit Joshi and Priyank Shethia released the preprint <a href="https://arxiv.org/abs/2610.18025">SHELDON: Reasoning through Dual Search over Hypothesis and Observation Spaces</a>.',
   },
   {
     date: "October 2026",
