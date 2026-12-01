@@ -29,9 +29,39 @@ const newsItems = [
   },
   {
     date: "October 2026",
+    category: "publications",
+    event:
+      'Cyrus Zhou presented the paper <a href="https://arxiv.org/abs/2604.08849">SatIR: Scalable High-Recall Constraint-Satisfaction-Based Information Retrieval for Clinical Trials Matching</a> at the 2026 Conference on Language Modeling (COLM), San Francisco, USA.',
+  },
+  {
+    date: "October 2026",
+    category: "publications",
+    event:
+      'Shicheng Liu presented the paper <a href="https://arxiv.org/abs/2604.06474">DataSTORM: Deep Research on Large-Scale Databases using Exploratory Data Analysis and Data Storytelling</a> at the 2026 Conference on Language Modeling (COLM), San Francisco, USA.',
+  },
+  {
+    date: "October 2026",
+    category: "demos",
+    event:
+      'Harshit Joshi and Priyank Shethia released <a href="https://sheldon.genie.stanford.edu/">SHELDON</a>, a scientific reasoning harness. <a href="https://arxiv.org/abs/2610.18025">Read the preprint</a>.',
+  },
+  {
+    date: "October 2026",
     category: "demos",
     event:
       '<a href="https://conversations.heynoora.com">Noora Social Conversations</a> launches as a free public beta to help people practice scenarios for empathy, question-asking, compliments, and more.',
+  },
+  {
+    date: "August 2026",
+    category: "grants",
+    event:
+      'Shicheng Liu, Harshit Joshi, Priyank Shethia, and Jiuding Sun took first place in the inaugural <a href="https://www.databricks.com/blog/evaluating-ai-agents-live-grounded-reasoning-cup">Databricks Grounded Reasoning Cup</a> with 63.3% accuracy.',
+  },
+  {
+    date: "November 2025",
+    category: "publications",
+    event:
+      'Sina Semnani presented the paper <a href="https://aclanthology.org/2025.emnlp-main.1763/">CHURRO: Making History Readable with an Open-Weight Large Vision-Language Model for High-Accuracy, Low-Cost Historical Text Recognition</a> at the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP), Suzhou, China.',
   },
   {
     date: "February 2025",
