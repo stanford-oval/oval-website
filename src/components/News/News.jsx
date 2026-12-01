@@ -206,7 +206,7 @@ export default function News() {
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
-              fill="none"
+              fill={active === "all" ? "none" : "currentColor"}
               stroke="currentColor"
               strokeWidth="1.7"
               className="news-filter-icon"
