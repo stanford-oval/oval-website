@@ -23,6 +23,12 @@ const newsItems = [
   },
   {
     date: "October 2026",
+    category: "grants",
+    event:
+      '<a href="https://aclanthology.org/2026.emnlp-main.2598/">Accountable AI with Grounded, Faithful, Consistent, Actionable Rationales: A Case Study in Clinical Trial Matching with VERDICT</a> by Zikai Zhou, Yufei Jin, Yilin Xu, Yu-Chiang Wang, Chieh-Ju Chao, and Monica Lam received an <a href="https://2026.emnlp.org/program/awards_papers/#outstanding-papers">Outstanding Paper Award</a> at EMNLP 2026.',
+  },
+  {
+    date: "October 2026",
     category: "demos",
     event:
       '<a href="https://conversations.heynoora.com">Noora Social Conversations</a> launches as a free public beta to help people practice scenarios for empathy, question-asking, compliments, and more.',
