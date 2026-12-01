@@ -19,7 +19,7 @@ const newsItems = [
     date: "November 2026",
     category: "grants",
     event:
-      'OVAL was selected for a <a href="https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants">2026 Stanford HAI Hoffman-Yee Grant</a> for "Making Precision Medicine a Reality with Human-Centered AI." The team is developing Scientific Researcher, an open-source AI platform that helps specialists investigate treatment questions existing studies cannot answer. Starting with breast cancer, it connects results to verified sources and reasoning experts can inspect and correct.',
+      'OVAL was selected for a <a href="https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants">2026 Stanford HAI Hoffman-Yee Grant</a> for "Making Precision Medicine a Reality with Human-Centered AI." The team is developing Scientific Researcher, an open-source AI platform that helps specialists investigate treatment questions existing studies cannot answer. <a href="https://hai.stanford.edu/research/grant-programs/hoffman-yee-research-grants?section=2026-grant-recipients">Read project description</a>.',
   },
   {
     date: "October 2026",
