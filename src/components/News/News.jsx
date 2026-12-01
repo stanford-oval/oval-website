@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import "./news.css";
 
 const categories = [
@@ -166,78 +166,27 @@ const newsItems = [
 
 export default function News() {
   const [active, setActive] = useState("all");
-  const [open, setOpen] = useState(false);
-  const menuRef = useRef(null);
   const visible =
     active === "all"
       ? newsItems
       : newsItems.filter((item) => item.category === active);
 
-  useEffect(() => {
-    if (!open) return;
-    const close = (event) => {
-      if (!menuRef.current?.contains(event.target)) setOpen(false);
-    };
-    document.addEventListener("mousedown", close);
-    return () => document.removeEventListener("mousedown", close);
-  }, [open]);
-
   return (
     <div>
       <div className="news-header">
         <h4>News</h4>
-        <div className="news-filter-menu" ref={menuRef}>
-          <button
-            type="button"
-            className={`news-filter-toggle${active === "all" ? "" : " is-filtered"}`}
-            aria-expanded={open}
-            aria-label={
-              active === "all"
-                ? "Filters"
-                : `Filters, ${categoryLabels[active]}`
-            }
-            onClick={() => setOpen((value) => !value)}
-          >
-            {active !== "all" && (
-              <span className={`news-label news-label-${active}`}>
-                {categoryLabels[active]}
-              </span>
-            )}
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.7"
-              className="news-filter-icon"
-              aria-hidden="true"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M3 5h18l-7 8.2V19l-4 2v-7.8L3 5z"
-              />
-            </svg>
-          </button>
-          {open && (
-            <div className="news-filters" role="group" aria-label="Filter news">
-              {categories.map((category) => (
-                <button
-                  key={category.id}
-                  type="button"
-                  className="news-filter"
-                  aria-pressed={active === category.id}
-                  onClick={() => {
-                    setActive(category.id);
-                    setOpen(false);
-                  }}
-                >
-                  {category.label}
-                </button>
-              ))}
-            </div>
-          )}
-        </div>
+        <select
+          className="news-filter-select"
+          aria-label="Filter news"
+          value={active}
+          onChange={(event) => setActive(event.target.value)}
+        >
+          {categories.map((category) => (
+            <option key={category.id} value={category.id}>
+              {category.label}
+            </option>
+          ))}
+        </select>
       </div>
       <ul>
         {visible.map((item, index) => (
