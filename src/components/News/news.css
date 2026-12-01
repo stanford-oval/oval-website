@@ -20,8 +20,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 2rem;
-  height: 2rem;
+  width: 2.5rem;
+  height: 2.5rem;
   padding: 0;
   border: none;
   border-radius: 999px;
@@ -43,8 +43,8 @@
 }
 
 .news-filter-icon {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: 1.65rem;
+  height: 1.65rem;
 }
 
 .news-filters {
