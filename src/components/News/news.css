@@ -86,25 +86,25 @@
   padding: 0.05rem 0.55rem;
   border-radius: 999px;
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   vertical-align: 0.1em;
 }
 
 .news-label-grants {
-  color: rgb(122 80 14);
-  background: rgb(240 214 160);
+  color: rgba(122, 80, 14, 0.72);
+  background: rgba(240, 214, 160, 0.4);
 }
 
 .news-label-publications {
-  color: rgb(var(--accent));
-  background: rgb(var(--accent-pale));
+  color: rgba(67, 12, 121, 0.62);
+  background: rgba(217, 197, 237, 0.45);
 }
 
 .news-label-demos {
-  color: rgb(14 96 102);
-  background: rgb(186 224 222);
+  color: rgba(14, 96, 102, 0.72);
+  background: rgba(186, 224, 222, 0.42);
 }
 
 .news-link a {
